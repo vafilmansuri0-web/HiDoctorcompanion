@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_description">Reads visible lesson text when enabled, to prepare a prompt for ChatGPT and insert copied answers into a focused answer field.</string>
+</resources>
